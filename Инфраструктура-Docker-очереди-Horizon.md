@@ -40,7 +40,3 @@
 
 У `laravel.test` настроен healthcheck PHP-FPM; от него зависит старт `nginx` (`depends_on: condition: service_healthy`).
 
-## Связанные документы
-
-- [getting-started.md](getting-started.md)
-- [feature-ai-ollama.md](feature-ai-ollama.md)
