@@ -55,7 +55,3 @@
 
 В **`compose.yaml`** описан сервис **`ollama`** с томом для кэша моделей. Блок `deploy.resources.reservations.devices` (NVIDIA GPU) можно убрать или изменить, если GPU нет — см. документацию Ollama для CPU-only.
 
-## Связанные документы
-
-- [configuration.md](configuration.md)
-- [infrastructure.md](infrastructure.md)
