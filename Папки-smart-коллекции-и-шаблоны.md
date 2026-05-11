@@ -35,7 +35,3 @@ DTO правил: `App\DTOs\SmartCollectionRulesData` (при использов
 | Коллекции | `SmartCollections\Index`, `Create`, `Edit` |
 | Шаблоны | `SnippetTemplates\Index`, `Create`, `Edit` |
 
-## Связанные документы
-
-- [data-model.md](data-model.md)
-- [feature-snippets.md](feature-snippets.md)
